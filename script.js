@@ -1,7 +1,5 @@
 (function() {
     'use strict';
-
-    // ---------- TYPING EFFECT ----------
     const words = ['MERN Stack Developer', 'CSE Student', 'Full-stack Dev', 'Problem Solver'];
     let wordIndex = 0,
         charIndex = 0,
@@ -30,8 +28,6 @@
         }
     }
     typeEffect();
-
-    // ---------- SCROLL REVEAL (Intersection Observer) ----------
     const reveals = document.querySelectorAll('.reveal');
     const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -41,14 +37,10 @@
         });
     }, { threshold: 0.15 });
     reveals.forEach(el => revealObserver.observe(el));
-
-    // ---------- BACK TO TOP ----------
     const backBtn = document.getElementById('backTop');
     backBtn.addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
     });
-
-    // ---------- ACTIVE NAV HIGHLIGHT ----------
     const navLinks = document.querySelectorAll('.nav-links a');
     const sectionIds = ['home', 'about', 'skills', 'projects', 'education', 'profiles', 'contact'];
 
@@ -68,11 +60,8 @@
             }
         });
     }
-
     window.addEventListener('scroll', updateActiveNav);
     window.addEventListener('load', updateActiveNav);
-
-    // ---------- CONTACT FORM (simple alert) ----------
     const contactForm = document.getElementById('contactForm');
     contactForm.addEventListener('submit', function(e) {
         e.preventDefault();

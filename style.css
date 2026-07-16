@@ -19,7 +19,6 @@ body {
     padding: 0 24px;
 }
 
-/* ---------- GLASS MIXIN (warm) ---------- */
 .glass {
     background: rgba(255, 242, 235, 0.5);
     backdrop-filter: blur(10px);
@@ -29,7 +28,6 @@ body {
     border-radius: 32px;
 }
 
-/* ---------- STICKY NAV ---------- */
 nav {
     position: sticky;
     top: 0;
@@ -82,7 +80,6 @@ nav {
     border-bottom-color: #d99a7a;
 }
 
-/* ---------- BUTTONS ---------- */
 .btn {
     padding: 12px 34px;
     border-radius: 60px;
@@ -119,7 +116,6 @@ nav {
     color: white;
 }
 
-/* ---------- HERO ---------- */
 .hero {
     padding: 60px 0 40px;
     display: flex;
@@ -206,7 +202,6 @@ nav {
     transform: scale(1.08);
 }
 
-/* ---------- SECTION TITLES ---------- */
 .section-title {
     font-size: 2.4rem;
     font-weight: 700;
@@ -230,7 +225,6 @@ nav {
     padding: 60px 0;
 }
 
-/* ---------- ABOUT ---------- */
 .about-flex {
     display: flex;
     flex-wrap: wrap;
@@ -252,7 +246,6 @@ nav {
     color: #b36b52;
 }
 
-/* ---------- SKILLS ---------- */
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
@@ -288,7 +281,6 @@ nav {
     color: #2d1b1b;
 }
 
-/* ---------- PROJECTS ---------- */
 .project-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -341,7 +333,6 @@ nav {
     margin-right: 4px;
 }
 
-/* ---------- EDUCATION ---------- */
 .edu-card {
     background: rgba(255, 242, 235, 0.3);
     backdrop-filter: blur(8px);
@@ -360,7 +351,6 @@ nav {
     color: #4d322a;
 }
 
-/* ---------- CODING PROFILES ---------- */
 .profile-cards {
     display: flex;
     flex-wrap: wrap;
@@ -393,7 +383,6 @@ nav {
     color: #b36b52;
 }
 
-/* ---------- CONTACT ---------- */
 .contact-flex {
     display: flex;
     flex-wrap: wrap;
@@ -460,7 +449,6 @@ nav {
     width: 28px;
 }
 
-/* ---------- FOOTER ---------- */
 footer {
     margin-top: 40px;
     padding: 28px 0;
@@ -484,7 +472,6 @@ footer {
     transform: scale(1.1);
 }
 
-/* ---------- BACK TO TOP ---------- */
 .back-top {
     position: fixed;
     bottom: 30px;
@@ -508,7 +495,6 @@ footer {
     border-color: #b36b52;
 }
 
-/* ---------- SCROLL REVEAL ---------- */
 .reveal {
     opacity: 0;
     transform: translateY(30px);
@@ -520,7 +506,6 @@ footer {
     transform: translateY(0);
 }
 
-/* ---------- RESPONSIVE ---------- */
 @media (max-width: 700px) {
     .nav-flex {
         flex-direction: column;
